@@ -1,0 +1,51 @@
+body {
+    background-color: green;
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   justify-content: center;
+}
+
+h1 {
+    color: rgb(0, 0, 0);
+}
+.Lista_Conteiner ul {
+    list-style: none;
+    display: flex;
+    border: solid 5px black;
+    max-width: 960px;
+    width: 90%;
+    flex-wrap: wrap;
+    gap: 16px;
+    
+
+}
+.Lista_Conteiner ul li{
+    background-color: white;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba ( 0 , 0 , 0 , 2 );
+    border-radius: 5px;
+    flex-basis: 200px;
+    background-image: url(img/thumb02.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+}
+.Lista-imagem img{
+    border-radius: 50%;
+    width: 80px;
+
+}
+.Lista-cotatos_nome{
+    font-size: 24px;
+    color: rgb(36, 36, 36);
+    margin: 0px;
+}
+.itens_botoes{
+    display: flex;
+    justify-content: space-evenly;
+
+}
